@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="container">
+        <h1>ROCK PAPER SCISSOR</h1>
+
+        <div id="box">
+            <img src="https://thumb.photo-ac.com/6a/6a1c2bc753137fe598af559392418d01_t.jpeg" alt="Rock" class="choice" onclick="selectChoice('Rock')">
+
+            <img src="https://as2.ftcdn.net/jpg/02/43/06/89/1000_F_243068964_BqrpjOdMd2U7ZEGLjiO8l7h4Ut1j9hcA.jpg" alt="Paper" class="choice" onclick="selectChoice('Paper')">
+
+            <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/78c7b5d7e55f0e7c3d6ecf1d958f16e772f2c8b5.jpg" alt="Scissor" class="choice" onclick="selectChoice('Scissor')">
+        </div>
+
+        <div id="result">Make your move</div>
+
+        <div id="scoreboard">
+            <p>You: <span id="userScore">0</span></p>
+            <p>Computer: <span id="computerScore">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
